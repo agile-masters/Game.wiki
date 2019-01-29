@@ -1,4 +1,3 @@
-Welcome to the Game wiki!
 User Stories:
 As a user, we like to see scores, lives, and challenges in a game, not too hard though.
 As a user, we like to compete with others in a game.
