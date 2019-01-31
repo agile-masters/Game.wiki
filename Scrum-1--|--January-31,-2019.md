@@ -1,1 +1,6 @@
-# a
+Amirreza is working on the code for background, music, sidebar, and favicon. 
+Dylan is working on the code for the menu, play button, and shop button.
+Nick has been working on files and styles of our game.
+Nathan tells us what to do and writing this Wiki for people who are looking forward to playing our game.
+Here is a photo of our Standup meeting:
+![](https://gm1.ggpht.com/KVWby5lKld0j_Tk2yilam1bzj30qsBSap8-WEnAIUVlbCM5486cruQy3F1fFb_uiadpe1AxtAG6bm2HVrEffUqFDIoEdjftkOE639SAvslUJWCAdouOQ4bVqdtl65nnWrvuroWnQs9f_7IroVUjNHBCRxUMmDqIanBs8Y8XWMXFhtBvPlxUhF_RmD0ZpMM7hZPHP7cpwS6kRy3v8SYAj6KfT0ooYCCivTv2vZToyZTZz8RmUt1LLNkdpDimARvfr5a64snIucU7xZe3fKayqxooQGoCi31yU0jDzYH90Owu-9Mn9EBi6JJsyhT-J7gjOBI8AaVuMW5ynVQ5gUhrRhpuSCyBGQ5AkCUf0LVqCL0c9H3ad7OEQBF_R3Vla28q9OOpbjgUFtsf_nXLBL8DfAIs8ioi-FCiq7CeVXFvW1LADtLkUyFBiLiLo9I_QxhzqJfEdOEKWTaQEPiDcyXvTuGsUtmncj1JoBxXoOuo7En0Cxu14Z_eRLgKqESIM25bMe0heL44jCFvBANSYNDhS3WRV1yM6EURM5DeGoDyCFCHGPVHtoehn39D_jXBeK1ROkMbb3dK1X6rUzUlJ7z6YnS162t33x0MHozVEsZXL_YlnhVEd8PrWFBJaZ2iq8rLMN0nnj2EPinFfdPFznuS3AM1L2tM1rCd_eMhEwSXCleRIfSoiT6X5EMRk2eRv_KOouvC4nBErkwlkMHAUVmZqEkt7VthgLw=s0-l75-ft-l75-ft)
