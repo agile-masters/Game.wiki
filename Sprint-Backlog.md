@@ -1,9 +1,17 @@
-User Stories:
-As a user, we like to see scores, lives, and challenges in a game, not too hard though.
-As a user, we like to compete with others in a game.
-As a user, we do not like a too long and too short game.
-As a user, we like to play eye-catching games.
-As a user, we like to save our games in the best stage and whenever we want.
-As a user, we do not like playing games without sound explosions and audio.
-As a user, we want the website that we play on look secure and reliable.
-Burndown chart:
+# User Stories
+
+## As a general user:
+I want to see scores, lives and challenges so that I can keep track of my progress.
+I want a game with graphical enhancement so that I will be aesthetically pleased.
+I want a game that looks sound regarding web security so that I can feel that I trust the site. 
+
+## As a socially-oriented user:
+I want the ability to compete with a real opponent so that I can play with my friends and acquaintances.
+
+## As a user with diminishing attention span:
+I want a game of moderate length so that I will continue to be mentally stimulated by the game.
+I want sound effects (i.e. explosions) so that the game is stimulating in visual and auditory areas. 
+
+## As a recurring user:
+I want to able to save my progress in the game so that I do not have to restart each time and lose my progress. 
+
