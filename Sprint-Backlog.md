@@ -17,4 +17,4 @@ I want to able to save my progress in the game so that I do not have to restart 
 
 ## Burndown Chart
 Here is a photo of our burndown chart, made by Nathan and Amir in the sprint planning session.
-[Burndown Chart](https://lh3.googleusercontent.com/FAyQDKQequCfp7RHzYM3jKObQKEL6qbSAtInOTH9oZrfl6TLHIUEzexIUW-WAPttXgp34YhFhIWjQydS-hOt0y3vx2mxZznSOqOll8W2cK2S_0y16as=w572)
+[Burndown Chart](https://imgur.com/a/p7ad8nq)
