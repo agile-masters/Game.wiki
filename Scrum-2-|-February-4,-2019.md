@@ -8,3 +8,4 @@ He is putting the codes in order because we have to write our codes on our compu
 Unfortunately, Nathan could not be present at this scrum due to personal problems. Hopefully, there won't be a delay in our game release date.
 # Standup Meeting
 ![photo]
+https://serving.photos.photobox.com/729780917013e8a91c995197f90d1221077dd26ff9546631987082c0f0d036cec14e0ef7.jpg
