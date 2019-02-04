@@ -1,10 +1,11 @@
-# Amirreza
+An update from our team:
+## Amirreza
 He is working on the scores and improving the audio in order to make it stopped when the player loses or wins the game.
-# Dylan
+## Dylan
 He is working on the buttons. Designing the buttons are not as easy as we thought. Our buttons include play/stop and start/shop.
-# Nick
+## Nick
 He is putting the codes in order because we have to write our codes on our computers and we cannot change the code at the same time.
-# Nathan
+## Nathan
 Unfortunately, Nathan could not be present at this scrum due to personal problems. Hopefully, there won't be a delay in our game release date.
-# Standup Meeting
+## Standup Meeting
 ![](https://serving.photos.photobox.com/729780917013e8a91c995197f90d1221077dd26ff9546631987082c0f0d036cec14e0ef7.jpg)
