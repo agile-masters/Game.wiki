@@ -14,7 +14,7 @@ Audio takes time to play. We are changing the format to mp3 in order to get a fi
 The size of the canvas is too small. We are changing the size of the main rectangle and the bricks.
 ## Standup Meeting
 ![](https://serving.photos.photobox.com/729780917013e8a91c995197f90d1221077dd26ff9546631987082c0f0d036cec14e0ef7.jpg)
-# Objectives of Scrum 2
+# Objectives for Scrum 2
 Getting the audio and background files ready
 ***
 Making a URL of them by posting them on the internet
