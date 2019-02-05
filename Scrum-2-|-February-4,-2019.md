@@ -1,4 +1,6 @@
 An update from our team:
+# Progress Review
+The main code is almost ready. Background, sidebar, audio, and start button are done throughout the weekend. The only thing that we have to share ideas about and make a final decision is the choice of background, audio, and styles of our page.
 ## Amirreza
 He is working on the scores and improving the audio in order to make it stopped when the player loses or wins the game.
 ## Dylan
