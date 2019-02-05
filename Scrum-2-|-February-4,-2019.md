@@ -9,5 +9,8 @@ He is working on the buttons. Designing the buttons are not as easy as we though
 He is putting the codes in order because we have to write our codes on our computers and we cannot change the code at the same time.
 ## Nathan
 Unfortunately, Nathan could not be present at this scrum due to personal problems. Hopefully, there won't be a delay in our game release date.
+## Issues
+Audio takes time to play. We are changing the format to mp3 in order to get a file with less size.
+The size of the canvas is too small. We are changing the size of the main rectangle and the bricks.
 ## Standup Meeting
 ![](https://serving.photos.photobox.com/729780917013e8a91c995197f90d1221077dd26ff9546631987082c0f0d036cec14e0ef7.jpg)
