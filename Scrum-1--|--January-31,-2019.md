@@ -19,4 +19,10 @@ As the scrum master, he has been working with the team to ensure smooth transiti
 ***
 
 We are looking forward to the release on February 8th.
+# Objectives for Scrum 1
+Finalizing the Main Code
+***
+Making the canvas
+***
+Getting the background, audio, sidebar, favicon, and play/stop button codes
 
