@@ -15,5 +15,5 @@ Uploading the code to GitHub
 # Blocking Issues
 The sound effects do not work or they take time to be played. Amirreza asked Dylan and they had worked on it but they found out they have to change the entire audio codes which they did not have time to.
 Coordinates of balls speed could not fit but after changing the place of the code it did work.
-Photo of Our Standup:
+# Photo of Our Standup:
 [Photo](https://imgur.com/a/mPK8XZS)
