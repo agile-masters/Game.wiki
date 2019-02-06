@@ -6,7 +6,7 @@ He was working on the timer and background for canvas. He also tried adding soun
 Our presenters have been working hard on their presentation on our sprint review session on February 8th. Unfortunately, Nathan cannot be here for the sprint review and Dylan has to carry his important role.
 ## Nick
 He helped Amir in coding sound effects and finding files for sounds and background.
-# Objectives
+# Objectives for Scrum 3
 Debugging the code
 ***
 Finishing the code and details
